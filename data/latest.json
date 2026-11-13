@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-06T12:55:23.233Z",
+  "generatedAt": "2026-11-13T13:04:44.049Z",
   "projects": [
     {
       "id": "sonnenberg",
@@ -17,7 +17,7 @@
       "grouped": true,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-11-06T12:55:23.233Z",
+      "fetchedAt": "2026-11-13T13:04:44.049Z",
       "units": [
         {
           "id": "A1-1",
@@ -505,7 +505,7 @@
       "grouped": true,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-11-06T12:55:23.233Z",
+      "fetchedAt": "2026-11-13T13:04:44.049Z",
       "units": [
         {
           "id": "A1",
@@ -908,7 +908,7 @@
       "grouped": false,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-11-06T12:55:23.233Z",
+      "fetchedAt": "2026-11-13T13:04:44.049Z",
       "units": [
         {
           "id": "12a",
@@ -1144,7 +1144,7 @@
       "grouped": true,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-11-06T12:55:23.233Z",
+      "fetchedAt": "2026-11-13T13:04:44.049Z",
       "units": [
         {
           "id": "A1.0.1",
@@ -2822,7 +2822,7 @@
       "grouped": false,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-11-06T12:55:23.233Z",
+      "fetchedAt": "2026-11-13T13:04:44.049Z",
       "units": [
         {
           "id": "9901",
@@ -3212,7 +3212,7 @@
       "grouped": true,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-11-06T12:55:23.233Z",
+      "fetchedAt": "2026-11-13T13:04:44.049Z",
       "units": [
         {
           "id": "A.1",
@@ -3464,7 +3464,7 @@
       "grouped": true,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-11-06T12:55:23.233Z",
+      "fetchedAt": "2026-11-13T13:04:44.049Z",
       "units": [
         {
           "id": "22 1",
@@ -4256,7 +4256,7 @@
       "grouped": true,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-11-06T12:55:23.233Z",
+      "fetchedAt": "2026-11-13T13:04:44.049Z",
       "units": [
         {
           "id": "A1",
