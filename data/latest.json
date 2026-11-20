@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-13T13:04:44.049Z",
+  "generatedAt": "2026-11-20T13:59:00.324Z",
   "projects": [
     {
       "id": "sonnenberg",
@@ -15,9 +15,10 @@
         8.182824
       ],
       "grouped": true,
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTP 404",
       "fetchedAt": "2026-11-13T13:04:44.049Z",
+      "stale": true,
       "units": [
         {
           "id": "A1-1",
@@ -503,9 +504,10 @@
         8.185251
       ],
       "grouped": true,
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTP 404",
       "fetchedAt": "2026-11-13T13:04:44.049Z",
+      "stale": true,
       "units": [
         {
           "id": "A1",
@@ -908,7 +910,7 @@
       "grouped": false,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-11-13T13:04:44.049Z",
+      "fetchedAt": "2026-11-20T13:59:00.324Z",
       "units": [
         {
           "id": "12a",
@@ -1144,7 +1146,7 @@
       "grouped": true,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-11-13T13:04:44.049Z",
+      "fetchedAt": "2026-11-20T13:59:00.324Z",
       "units": [
         {
           "id": "A1.0.1",
@@ -2822,7 +2824,7 @@
       "grouped": false,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-11-13T13:04:44.049Z",
+      "fetchedAt": "2026-11-20T13:59:00.324Z",
       "units": [
         {
           "id": "9901",
@@ -3210,9 +3212,10 @@
         8.207918
       ],
       "grouped": true,
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTP 404",
       "fetchedAt": "2026-11-13T13:04:44.049Z",
+      "stale": true,
       "units": [
         {
           "id": "A.1",
@@ -3462,9 +3465,10 @@
         7.942468
       ],
       "grouped": true,
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTP 404",
       "fetchedAt": "2026-11-13T13:04:44.049Z",
+      "stale": true,
       "units": [
         {
           "id": "22 1",
@@ -4254,9 +4258,10 @@
         8.043257
       ],
       "grouped": true,
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "HTTP 404",
       "fetchedAt": "2026-11-13T13:04:44.049Z",
+      "stale": true,
       "units": [
         {
           "id": "A1",
