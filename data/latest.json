@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-20T13:59:00.324Z",
+  "generatedAt": "2026-11-27T15:01:56.355Z",
   "projects": [
     {
       "id": "sonnenberg",
@@ -910,7 +910,7 @@
       "grouped": false,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-11-20T13:59:00.324Z",
+      "fetchedAt": "2026-11-27T15:01:56.355Z",
       "units": [
         {
           "id": "12a",
@@ -1146,7 +1146,7 @@
       "grouped": true,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-11-20T13:59:00.324Z",
+      "fetchedAt": "2026-11-27T15:01:56.355Z",
       "units": [
         {
           "id": "A1.0.1",
@@ -2394,9 +2394,9 @@
           "area": 102.7,
           "areaText": "102.7 m²",
           "floor": null,
-          "price": null,
-          "priceText": "–",
-          "status": "reserved",
+          "price": 935000,
+          "priceText": "935'000.–",
+          "status": "available",
           "extra": {
             "Aussenfläche": "20.8 m²",
             "Keller": "9.4 m²",
@@ -2767,19 +2767,19 @@
       ],
       "summary": {
         "total": 90,
-        "available": 61,
-        "reserved": 8,
+        "available": 62,
+        "reserved": 7,
         "sold": 21,
         "unknown": 0,
-        "availableVolume": 55875000,
+        "availableVolume": 56810000,
         "byRooms": {
           "4.5": {
             "total": 61,
-            "available": 49,
-            "reserved": 4,
+            "available": 50,
+            "reserved": 3,
             "sold": 8,
             "unknown": 0,
-            "availableVolume": 44440000
+            "availableVolume": 45375000
           },
           "3.5": {
             "total": 19,
@@ -2822,9 +2822,10 @@
         8.594109
       ],
       "grouped": false,
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "Keine Einheiten erkannt – Seitenstruktur hat sich vermutlich geändert",
       "fetchedAt": "2026-11-20T13:59:00.324Z",
+      "stale": true,
       "units": [
         {
           "id": "9901",
