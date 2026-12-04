@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T15:01:56.355Z",
+  "generatedAt": "2026-12-04T14:00:02.261Z",
   "projects": [
     {
       "id": "sonnenberg",
@@ -910,7 +910,7 @@
       "grouped": false,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-11-27T15:01:56.355Z",
+      "fetchedAt": "2026-12-04T14:00:02.261Z",
       "units": [
         {
           "id": "12a",
@@ -1146,7 +1146,7 @@
       "grouped": true,
       "ok": true,
       "error": null,
-      "fetchedAt": "2026-11-27T15:01:56.355Z",
+      "fetchedAt": "2026-12-04T14:00:02.261Z",
       "units": [
         {
           "id": "A1.0.1",
